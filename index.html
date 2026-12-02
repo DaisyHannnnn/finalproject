@@ -160,11 +160,33 @@
         font-size: 20px;
         font-weight: 200;
         padding-top: 20px;
-        padding-left: 60px
+        padding-left: 100px
       }
       .explore img{
         
       }
+      /* AI-assisted component: Collection link button
+   Tool: ChatGPT
+   Prompt: How do I style a hyperlink as a button
+   that leads to another HTML page?
+*/
+      .collection-button {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 60px;
+     }
+      
+    .collection-button a {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 25px;
+    font-weight: 500;
+    color: white;
+    text-decoration: none;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 15px 30px;
+    display: inline-block;
+}
     </style>
   </head>
   
@@ -204,6 +226,9 @@ Prompt: How do I create a navigation menu linking four HTML pages?
       <h2>EXPLORE THE COLLECTION</h2>
       <img src="film-cover.png"alt="All film cover" width="1200">
       </div>
+    <div class="collection-button">
+      <a href="collection.html">View Full Collection</a>
+    </div>
   
   </body>
 </html>
