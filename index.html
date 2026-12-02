@@ -4,13 +4,26 @@
     <meta charset="UTF-8">
     <title>ÇINÉMA</title>
     
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    
     <style>
+      /* AI-assisted CSS: Background image
+   Tool: ChatGPT
+   Prompt: How do I add a background image to my
+   website, make it cover the screen, and keep
+   it fixed while scrolling?
+*/
       body{
-        margin: 0;
-        background-color: #030810;
+        background-color: #000000;
         color: white;
         width: 1200px;
         margin: 0 auto;
+        background-image: url("background-glow.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
       }
       
       /* AI-assisted code
@@ -19,12 +32,19 @@
    navigation links on the right, align them vertically,
    and add a bottom border to the navigation bar?
 */
+      
+      /* Reference: W3Schools - CSS Box Sizing
+   https://www.w3schools.com/css/css3_box-sizing.asp
+*/
       nav{
         display: flex;
         align-items: center;
         justify-content: space-between;
         border-bottom: 1px solid #777d88;
+        height: 126px;
+        box-sizing: border-box;
       }
+      
       nav ul{
         list-style: none;
         display: flex;
@@ -34,10 +54,116 @@
       nav a{
         color: white;
         text-decoration: none;
+        font-family: "DM Sans", sans-serif;
+        font-size: 20px;
+        font-weight: 400;
       }
       
       nav img{
-        width: 115;
+        width: 115px;
+        height: auto;
+        margin-left: 20px;
+      }
+      /* Reference: W3Schools - CSS Box Sizing
+   https://www.w3schools.com/css/css3_box-sizing.asp
+*/
+      .hero{
+        text-align: center;
+        padding-top: 100px;
+        padding-bottom: 150px;
+        height: 775px;
+        box-sizing: border-box;
+      }
+      .hero img{
+        margin-right: 50px;
+      }
+      .welcome{
+        font-size: 20px;
+        font-family: "DM Sans", sans-serif;
+      }
+      .subtitle{
+        font-size: 20px;
+        font-weight: 250;
+        margin-top: 0;
+        font-family: "DM Sans", sans-serif;
+      }
+      .divider-line1{
+        width: 135px;
+        border: none;
+        border-top: 1px solid white;
+        margin: 0 auto;
+      }
+      .divider-line2{
+        width: 1100px;
+        border: none;
+        border-top: 0.5px solid white;
+        margin: 45px auto 0;
+      }
+      .featured{
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .featured h2{
+        text-align: left;
+        font-family: "DM Sans", sans-serif;
+        font-size: 25px;
+        font-weight: 200;
+        padding-left: 60px;
+      }
+      .featured img{
+        padding-top: 20px;
+        margin-left: 100px;
+        width: 1000px;
+        height: auto;
+      }
+      .featured h3{
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 25px;
+        font-weight: 300;
+        padding-left: 100px;
+        margin-top: 40px;
+        margin-bottom: 10px;
+        text-align: left;
+      }
+      .film-info{
+        padding-left: 100px;
+        font-family: "IBM Plex Mono", monospace;
+        text-align: left;
+      }
+     /* AI-assisted CSS: Background masking
+   Tool: ChatGPT
+   Prompt: How can I gradually transition between
+   two fixed background images without affecting
+   the opacity of text and other content?
+*/
+      .explore{
+        position: relative;
+        isolation: isolate;
+      }
+      
+      .explore::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        top: -150px;
+        z-index: -1;
+        background-image: url("background2.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+       mask-image: linear-gradient(to bottom, transparent, black 40%);
+}
+      .explore h2{
+        text-align: left;
+        font-family: "DM Sans", sans-serif;
+        font-size: 20px;
+        font-weight: 200;
+        padding-top: 20px;
+        padding-left: 60px
+      }
+      .explore img{
+        
       }
     </style>
   </head>
@@ -50,6 +176,8 @@ Tool: ChatGPT
 Prompt: How do I create a navigation menu linking four HTML pages?
 -->
 <nav>
+
+  <img src="logo.png" alt="CINEMA logo" width="115">
   <ul>
     <li><a href="index.html">HOME</a></li>
     <li><a href="collection.html">COLLECTION</a></li>
@@ -57,5 +185,25 @@ Prompt: How do I create a navigation menu linking four HTML pages?
     <li><a href="about.html">ABOUT ME</a></li>
   </ul>
 </nav>
+    <div class="hero">
+    <hr class="divider-line1">
+    <p class="welcome">Welcome</p>
+    <img src="logo.png" alt="CINEMA logo" width="850">
+    <p class="subtitle">A PERSONAL FILM ARCHIVE</p>
+    </div>
+    <hr class="divider-line2">
+    
+    <div class="featured">
+       <h2>FEATURED FILM</h2>
+       <img src="lilychouchouu.png"alt="All About Lily Chou-Chou film still" width="1200">
+       <h3>All About Lily Chou-Chou</h3>
+      <p class="film-info">2001 - Directed by Shunji Iwai</p>
+      </div>
+    <hr class="divider-line2">
+    <div class="explore">
+      <h2>EXPLORE THE COLLECTION</h2>
+      <img src="film-cover.png"alt="All film cover" width="1200">
+      </div>
+  
   </body>
 </html>
