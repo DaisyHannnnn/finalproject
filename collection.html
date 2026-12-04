@@ -169,7 +169,7 @@
     gap: 50px;
     width: 1100px;
     margin: 0 auto;
-    align-items: start;
+    align-items: stretch;
 }
       
 .synopsis-line {
@@ -181,10 +181,17 @@
 .archive-number {
     font-family: "DM Sans", sans-serif;
     font-size: 20px;
-    font-weight: 400;
+    font-weight: 200;
     margin-top: 0;
     margin-bottom: 10px;
 }
+      
+  .movie-right {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+      
 .movie-right h2 {
     font-family: "IBM Plex Mono", monospace;
     font-size: 50px;
@@ -214,8 +221,15 @@
     font-family: "DM Sans", sans-serif;
     font-size: 15px;
     font-weight: 300;
-    margin-top: 110px;
+    margin-top: auto;
+    margin-bottom: 0; 
 }
+      .movie-left img{
+        width: 400px;
+        height: 600px;
+        object-fit: cover;
+        object-position: center;
+      }
       
     </style>
   </head>
@@ -276,7 +290,7 @@
   </label>
   
   <label for="movie8">
-  <img src="poster8.jpg" alt="Valerie and Her Week of Wonders" width="180" height="270">
+  <img src="poster8.webp" alt="Suicide Room" width="180" height="270">
   </label>
   
   <label for="movie9">
@@ -296,9 +310,9 @@
     </div>
   
     <div class="movie-right">
-    <p>ARCHIVE NO. 001</p>
+    <p class="archive-number">ARCHIVE NO. 001</p>
     <h2>All About Lily Chou-Chou</h2>
-    <p>2001 / Shunji Iwai</p>
+    <p class="movie-director">2001 / Shunji Iwai</p>
     <hr class="synopsis-line">
     <h3>Synopsis</h3>
     <p class="synopsis-text">
@@ -312,22 +326,194 @@
  <div class="movie-details" id="details2">
     <div class="movie-information">
      <div class="movie-left">
-      <img src="lilychouchouscene.jpg" alt="All About Lily Chou-Chou film still" width="400">
+      <img src="Alicescene.jpeg" alt="Alice in Wonderland" width="400">
     </div>
   
     <div class="movie-right">
-    <p>ARCHIVE NO. 001</p>
-    <h2>All About Lily Chou-Chou</h2>
-    <p>2001 / Shunji Iwai</p>
+    <p class="archive-number">ARCHIVE NO. 002</p>
+    <h2>Alice in Wonderland</h2>
+    <p class="movie-director">2010 / TIM BURTON</p>
     <hr class="synopsis-line">
     <h3>Synopsis</h3>
     <p class="synopsis-text">
-      Yuichi, a quiet and isolated teenager, finds comfort in the music of Lily Chou-Chou as he struggles with bullying and loneliness. Through fragmented memories and online conversations, the film explores the emotional isolation of adolescence and the fragile connection between music, identity, and reality.
+      Nineteen-year-old Alice returns to a mysterious world she once visited as a child. Reunited with its eccentric inhabitants, she becomes involved in a conflict between the Red Queen and the White Queen. Her journey challenges expectations and encourages her to discover her own identity and independence.
     </p>
-    <p class="movie-duration">146 mins / Psychological Drama</p>
+    <p class="movie-duration">109 mins / Fantasy Adventure</p>
     </div>
     </div>
 </div>
+  
+  <div class="movie-details" id="details3">
+    <div class="movie-information">
+     <div class="movie-left">
+      <img src="dronwinglovescene.jpg" alt="Drowning Love" width="400">
+    </div>
+  
+    <div class="movie-right">
+    <p class="archive-number">ARCHIVE NO. 003</p>
+    <h2>Drowning Love</h2>
+    <p class="movie-director">2016 / YUKI YAMATO</p>
+    <hr class="synopsis-line">
+    <h3>Synopsis</h3>
+    <p class="synopsis-text">
+      Natsume, a teenage model, moves from Tokyo to a small coastal town, where she encounters the mysterious and rebellious Ko. Their intense relationship develops through attraction, vulnerability, and emotional conflict, capturing the beauty and instability of first love.
+    </p>
+    <p class="movie-duration">111 mins / Romantic Drama</p>
+    </div>
+    </div>
+</div>
+  
+  <div class="movie-details" id="details4">
+    <div class="movie-information">
+     <div class="movie-left">
+      <img src="confessions.jpg" alt="confessions" width="400">
+    </div>
+  
+    <div class="movie-right">
+    <p class="archive-number">ARCHIVE NO. 004</p>
+    <h2>Confessions</h2>
+    <p class="movie-director">2010 /  TETSUYA NAKASHIMA</p>
+    <hr class="synopsis-line">
+    <h3>Synopsis</h3>
+    <p class="synopsis-text">
+      On the last day of the school term, a middle school teacher reveals that two of her students were responsible for the death of her young daughter. Her pursuit of revenge unfolds through multiple perspectives, exposing the characters' secrets and moral contradictions.
+    </p>
+    <p class="movie-duration">106 mins / Psychological Thriller</p>
+    </div>
+    </div>
+</div>
+  
+  <div class="movie-details" id="details5">
+    <div class="movie-information">
+     <div class="movie-left">
+      <img src="Hana&Alice.jpg" alt="Hana and Alice" width="400">
+    </div>
+  
+    <div class="movie-right">
+    <p class="archive-number">ARCHIVE NO. 005</p>
+    <h2>Hana and Alice</h2>
+    <p class="movie-director">2004 / SHUNJI IWAI</p>
+    <hr class="synopsis-line">
+    <h3>Synopsis</h3>
+    <p class="synopsis-text">
+      Hana and Alice are two inseparable friends whose relationship becomes complicated when Hana develops feelings for an older student. After inventing a story about his memory loss, Hana draws Alice into an increasingly elaborate deception. The film explores friendship, jealousy, innocence, and the uncertainty of growing up.
+    </p>
+    <p class="movie-duration">135 mins / Coming-of-Age Drama</p>
+    </div>
+    </div>
+</div>
+  
+  <div class="movie-details" id="details6">
+    <div class="movie-information">
+     <div class="movie-left">
+      <img src="Handmaiden.jpg" alt="The Handmaiden" width="400">
+    </div>
+  
+    <div class="movie-right">
+    <p class="archive-number">ARCHIVE NO. 006</p>
+    <h2>The Handmaiden</h2>
+    <p class="movie-director">2016 / PARK CHAN-WOOK</p>
+    <hr class="synopsis-line">
+    <h3>Synopsis</h3>
+    <p class="synopsis-text">
+     Set in Korea during the Japanese colonial period, a young woman named Sook-hee is hired as the handmaiden of a wealthy Japanese heiress. Secretly involved in a scheme to steal her fortune, Sook-hee finds herself developing unexpected feelings for her mistress. Their relationship unfolds through deception, desire, and the pursuit of freedom.
+    </p>
+    <p class="movie-duration">145 mins / Psychological Thriller</p>
+    </div>
+    </div>
+</div>
+  
+  
+   <div class="movie-details" id="details7">
+    <div class="movie-information">
+     <div class="movie-left">
+      <img src="perfectblue.jpg" alt="Perfect Blue" width="400">
+    </div>
+  
+    <div class="movie-right">
+    <p class="archive-number">ARCHIVE NO. 007</p>
+    <h2>Perfect Blue</h2>
+    <p class="movie-director">1997 / SATOSHI KON</p>
+    <hr class="synopsis-line">
+    <h3>Synopsis</h3>
+    <p class="synopsis-text">
+     Mima, a former pop idol, leaves her music career to pursue acting. As she struggles with public expectations, obsessive fans, and disturbing experiences, her perception of reality begins to deteriorate. The boundaries between her public image and personal identity gradually dissolve.
+    </p>
+    <p class="movie-duration">81 mins / Psychological Thriller</p>
+    </div>
+    </div>
+</div>
+  
+    <div class="movie-details" id="details8">
+    <div class="movie-information">
+     <div class="movie-left">
+      <img src="Suicideroom.jpg" alt="Suicide room" width="400">
+    </div>
+  
+    <div class="movie-right">
+    <p class="archive-number">ARCHIVE NO. 008</p>
+    <h2>Suicide Room</h2>
+    <p class="movie-director">2011 / JAN KOMASA</p>
+    <hr class="synopsis-line">
+    <h3>Synopsis</h3>
+    <p class="synopsis-text">
+     Dominik, a high school student from a wealthy family, becomes increasingly isolated after experiencing humiliation and rejection from his classmates. Seeking acceptance in an online community, he gradually withdraws from the real world. The film examines digital identity, emotional isolation, and the consequences of social alienation.
+    </p>
+    <p class="movie-duration">110 mins / Psychological Drama</p>
+    </div>
+    </div>
+</div>
+  
+   <div class="movie-details" id="details9">
+    <div class="movie-information">
+     <div class="movie-left">
+      <img src="mononoke.jpg" alt="Mononoke" width="400">
+    </div>
+  
+    <div class="movie-right">
+    <p class="archive-number">ARCHIVE NO. 009</p>
+    <h2>Mononoke</h2>
+    <p class="movie-director">2024 / KENJI NAKAMURA</p>
+    <hr class="synopsis-line">
+    <h3>Synopsis</h3>
+    <p class="synopsis-text">
+    Two young women enter the inner chambers of the shogunate, where strict traditions and hidden rivalries shape their daily lives. When a mysterious supernatural presence begins to emerge, the Medicine Seller investigates its origins, uncovering the buried emotions and disturbing secrets within the palace.
+    </p>
+    <p class="movie-duration">89 mins / Supernatural Horror</p>
+    </div>
+    </div>
+</div>
+  
+   <div class="movie-details" id="details10">
+    <div class="movie-information">
+     <div class="movie-left">
+      <img src="yunv.jpg" alt="Tzarevna Scaling" width="400">
+    </div>
+  
+    <div class="movie-right">
+    <p class="archive-number">ARCHIVE NO. 010</p>
+    <h2>Tzarevna Scaling</h2>
+    <p class="movie-director">2020 / ULDUS BAKHTIOZINA</p>
+    <hr class="synopsis-line">
+    <h3>Synopsis</h3>
+    <p class="synopsis-text">
+   Polina, a young fishmonger, enters a fantastical world where she must undergo a series of unusual trials to become a princess. Combining Russian folklore with extravagant costumes and surreal imagery, the film questions traditional standards of femininity, beauty, and identity through a contemporary fairy tale.
+    </p>
+    <p class="movie-duration">70 mins / Surrealist Fantasy</p>
+    </div>
+    </div>
+</div>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   
   </body>
 </html>
