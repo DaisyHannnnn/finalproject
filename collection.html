@@ -1,1 +1,333 @@
-<h1>COLLECTION</h1>
+<!DOCTYPE html>
+<html lang="en-CA">
+  <head>
+    <meta charset="UTF-8">
+    <title>ÇINÉMA | Collection</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    
+    <style>
+      /* AI-assisted CSS: Background image
+   Tool: ChatGPT
+   Prompt: How do I add a background image to my
+   website, make it cover the screen, and keep
+   it fixed while scrolling?
+*/
+      body{
+        background-color: #000000;
+        color: white;
+        width: 1200px;
+        margin: 0 auto;
+        background-image: url("background-glow.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+      }
+      
+       nav{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid #777d88;
+        height: 126px;
+        box-sizing: border-box;
+      }
+      
+      nav ul{
+        list-style: none;
+        display: flex;
+        gap: 40px;
+        padding: 0;
+      }
+      nav a{
+        color: white;
+        text-decoration: none;
+        font-family: "DM Sans", sans-serif;
+        font-size: 20px;
+        font-weight: 400;
+      }
+       nav img{
+        width: 115px;
+        height: auto;
+        margin-left: 20px;
+      }
+      
+      .collection-title {
+        font-size: 20px;
+        padding-top: 30px;
+        padding-left: 35px;
+        font-weight: 250;
+        margin-top: 0;
+        font-family: "DM Sans", sans-serif;
+      }
+     /* AI-assisted CSS: Horizontal scrolling gallery
+   Tool: ChatGPT
+   Prompt: How can I display five movie posters
+   at a time and allow horizontal scrolling?
+*/
+      
+      .poster-gallery {
+    display: flex;
+    width: 1100px;
+    gap: 50px;
+    max-width: 100%;
+    overflow-x: auto;
+    margin: 100px auto 80px;
+    padding: 25px;
+        
+}
+
+.poster-gallery img {
+    width: 180px;
+    height: 270px;
+    object-fit: cover;
+    flex-shrink: 0;
+   
+}
+      
+.poster-gallery img:hover {
+    box-shadow: 0 0 20px #80bfff;
+}
+      
+      /* AI-assisted CSS: Custom scrollbar
+   Tool: ChatGPT
+   Prompt: How can I customize the horizontal
+   scrollbar to make it thin and ice blue?
+*/
+      
+ .poster-gallery::-webkit-scrollbar {
+    height: 3px;
+   
+}
+
+.poster-gallery::-webkit-scrollbar-track {
+    background: #ffffff20;
+}
+
+.poster-gallery::-webkit-scrollbar-thumb {
+    background: #c5e2ff;
+    border-radius: 5px;
+}
+
+.poster-gallery::-webkit-scrollbar-thumb:hover {
+    background: #ffffff;
+    box-shadow: 0 0 8px #ffffff,
+                0 0 20px #80bfff;
+}
+      
+  input[name="movie"] {
+    position: absolute;
+    opacity: 0;
+}
+
+.poster-gallery label {
+    cursor: pointer;
+    flex-shrink: 0;
+}
+      
+.movie-details {
+    display: none;
+}
+
+#movie1:checked ~ #details1 {
+    display: block;
+}
+#movie2:checked ~ #details2 {
+    display: block;
+}
+#movie3:checked ~ #details3 {
+    display: block;
+}
+#movie4:checked ~ #details4 {
+    display: block;
+}
+#movie5:checked ~ #details5{
+    display: block;
+}
+#movie6:checked ~ #details6 {
+    display: block;
+}
+#movie7:checked ~ #details7 {
+    display: block;
+}
+#movie8:checked ~ #details8 {
+    display: block;
+}
+#movie9:checked ~ #details9 {
+    display: block;
+}
+#movie10:checked ~ #details10{
+    display: block;
+}
+
+
+.movie-information {
+    display: grid;
+    grid-template-columns: 400px 650px;
+    gap: 50px;
+    width: 1100px;
+    margin: 0 auto;
+    align-items: start;
+}
+      
+.synopsis-line {
+    border: none;
+    border-top: 0.5px solid white;
+    width: 100%;
+}
+      
+.archive-number {
+    font-family: "DM Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+.movie-right h2 {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 50px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+      
+  .movie-director{
+      font-family: "DM Sans", sans-serif;
+      font-size: 20px;
+      font-weight: 600;
+      }
+.movie-right h3 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    color: #aaaaaa;
+}
+   .synopsis-text{
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 1.5;
+      }
+  .movie-duration {
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    margin-top: 110px;
+}
+      
+    </style>
+  </head>
+<body>
+
+    <nav>
+      <img src="logo.png" alt="CINEMA logo" width="115">
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="collection.html">COLLECTION</a></li>
+        <li><a href="watchlist.html">WATCHLIST</a></li>
+        <li><a href="about.html">ABOUT ME</a></li>
+      </ul>
+    </nav>
+<p class="collection-title">PERSONAL MOVIE COLLECTION </p>
+  <!-- AI-assisted component: Horizontal movie gallery
+     Tool: ChatGPT
+     Prompt: How can I create a horizontally scrolling
+     movie poster gallery? -->
+<input type="radio" name="movie" id="movie1" checked>
+<input type="radio" name="movie" id="movie2">
+<input type="radio" name="movie" id="movie3">
+<input type="radio" name="movie" id="movie4">
+<input type="radio" name="movie" id="movie5">
+<input type="radio" name="movie" id="movie6">
+<input type="radio" name="movie" id="movie7">
+<input type="radio" name="movie" id="movie8">
+<input type="radio" name="movie" id="movie9">
+<input type="radio" name="movie" id="movie10">
+<div class="poster-gallery">
+  
+  <label for="movie1">
+    <img src="poster1.jpg" alt="All About Lily Chou-Chou" width="180" height="270">
+  </label>
+
+  <label for="movie2">
+    <img src="poster2.jpg" alt="Alice in Wonderland" width="180" height="270">
+  </label>
+  
+  <label for="movie3">
+    <img src="poster3.jpg" alt="Drowning Love" width="180" height="270">
+  </label>
+  
+  <label for="movie4">
+  <img src="poster4.jpg" alt="Confession" width="180" height="270">
+  </label>
+  
+  <label for="movie5">
+  <img src="poster5.jpg" alt="Hana & Alice" width="180" height="270">
+  </label>
+  
+  <label for="movie6">
+  <img src="poster6.jpg" alt="Handmaiden" width="180" height="270">
+  </label>
+  
+  <label for="movie7">
+  <img src="poster7.jpg" alt="Perfect Blue" width="180" height="270">
+  </label>
+  
+  <label for="movie8">
+  <img src="poster8.jpg" alt="Valerie and Her Week of Wonders" width="180" height="270">
+  </label>
+  
+  <label for="movie9">
+  <img src="poster9.jpg" alt="Mononoke" width="180" height="270">
+  </label>
+  
+  <label for="movie10">
+  <img src="poster10.jpg" alt="Tyarevno Scoling" width="180" height="270">
+  </label>
+  
+</div>
+  
+  <div class="movie-details" id="details1">
+    <div class="movie-information">
+     <div class="movie-left">
+      <img src="lilychouchouscene.jpg" alt="All About Lily Chou-Chou film still" width="400">
+    </div>
+  
+    <div class="movie-right">
+    <p>ARCHIVE NO. 001</p>
+    <h2>All About Lily Chou-Chou</h2>
+    <p>2001 / Shunji Iwai</p>
+    <hr class="synopsis-line">
+    <h3>Synopsis</h3>
+    <p class="synopsis-text">
+      Yuichi, a quiet and isolated teenager, finds comfort in the music of Lily Chou-Chou as he struggles with bullying and loneliness. Through fragmented memories and online conversations, the film explores the emotional isolation of adolescence and the fragile connection between music, identity, and reality.
+    </p>
+    <p class="movie-duration">146 mins / Psychological Drama</p>
+    </div>
+    </div>
+</div>
+
+ <div class="movie-details" id="details2">
+    <div class="movie-information">
+     <div class="movie-left">
+      <img src="lilychouchouscene.jpg" alt="All About Lily Chou-Chou film still" width="400">
+    </div>
+  
+    <div class="movie-right">
+    <p>ARCHIVE NO. 001</p>
+    <h2>All About Lily Chou-Chou</h2>
+    <p>2001 / Shunji Iwai</p>
+    <hr class="synopsis-line">
+    <h3>Synopsis</h3>
+    <p class="synopsis-text">
+      Yuichi, a quiet and isolated teenager, finds comfort in the music of Lily Chou-Chou as he struggles with bullying and loneliness. Through fragmented memories and online conversations, the film explores the emotional isolation of adolescence and the fragile connection between music, identity, and reality.
+    </p>
+    <p class="movie-duration">146 mins / Psychological Drama</p>
+    </div>
+    </div>
+</div>
+  
+  </body>
+</html>
