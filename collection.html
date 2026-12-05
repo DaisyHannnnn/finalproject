@@ -231,6 +231,83 @@
         object-position: center;
       }
       
+      .frames-line{
+        width: 1100px;
+        border: none;
+        border-top: 1px solid white;
+        margin: 80px auto 30px;
+      }
+      
+      .frames-title{
+        font-family: "DM Sans", sans-serif;
+        font-size: 25px;
+        font-weight: 300;
+        width: 1100px;
+        margin: 0 auto;
+        text-align: left;
+        padding-top: 20px;
+      }
+      
+      .frames-gallery{
+        display: none;
+        grid-template-columns: 520px 520px;
+        column-gap: 60px;
+        row-gap: 90px;
+        width: 1100;
+        margin: 80px auto;
+      }
+      
+      .frame img{
+        width: 520px;
+        height: 270px;
+        object-fit: cover;
+        border-radius: 8px;
+        display: block;
+      }
+      
+      .frame p {
+       font-family: "IBM Plex Mono", monospace;
+       font-size: 18px;
+       font-weight: 700;
+       margin-bottom: 10px;
+}
+      
+#movie1:checked ~ #frames1 {
+    display: grid;
+}
+
+#movie2:checked ~ #frames2 {
+    display: grid;
+}
+#movie3:checked ~ #frames3 {
+    display: grid;
+}
+
+#movie4:checked ~ #frames4 {
+    display: grid;
+}
+#movie5:checked ~ #frames5 {
+    display: grid;
+}
+
+#movie6:checked ~ #frames6 {
+    display: grid;
+}
+#movie7:checked ~ #frames7 {
+    display: grid;
+}
+
+#movie8:checked ~ #frames8 {
+    display: grid;
+}
+#movie9:checked ~ #frames9 {
+    display: grid;
+}
+
+#movie10:checked ~ #frames10 {
+    display: grid;
+}
+      
     </style>
   </head>
 <body>
@@ -319,6 +396,8 @@
       Yuichi, a quiet and isolated teenager, finds comfort in the music of Lily Chou-Chou as he struggles with bullying and loneliness. Through fragmented memories and online conversations, the film explores the emotional isolation of adolescence and the fragile connection between music, identity, and reality.
     </p>
     <p class="movie-duration">146 mins / Psychological Drama</p>
+      
+      
     </div>
     </div>
 </div>
@@ -504,14 +583,47 @@
     </div>
 </div>
   
+  <hr class="frames-line">
+  <p class="frames-title">SELECTED FRAMES</p>
   
+  <div class="frames-gallery" id="frames1">
+    <div class="frame">
+      <p>FRAME /001</p>
+      <img src="lilyframe1.jpg" alt="Lily Chou-Chou frame 1" width="520" height="270">
+    </div>
+     <div class="frame">
+      <p>FRAME /002</p>
+      <img src="lilyframe2.jpg" alt="Lily Chou-Chou frame 2" width="520" height="270">
+  </div>
+  <div class="frame">
+      <p>FRAME /003</p>
+      <img src="lilyframe3.jpg" alt="Lily Chou-Chou frame 3" width="520" height="270">
+    </div>
+  <div class="frame">
+      <p>FRAME /004</p>
+      <img src="lilyframe4.jpg" alt="Lily Chou-Chou frame 4" width="520" height="270">
+    </div>
+   </div>
   
-  
-  
-  
-  
-  
-  
+    
+    <div class="frames-gallery" id="frames2">
+    <div class="frame">
+      <p>FRAME /001</p>
+      <img src="aliceframe1.jpg" alt="Alice in Wonderland frame 1" width="520" height="270">
+    </div>
+     <div class="frame">
+      <p>FRAME /002</p>
+      <img src="aliceframe2.jpeg" alt="Alice in Wonderland frame 2" width="520" height="270">
+      </div>
+  <div class="frame">
+      <p>FRAME /003</p>
+      <img src="aliceframe3.jpeg" alt="Alice in Wonderland frame 3" width="520" height="270">
+    </div>
+  <div class="frame">
+      <p>FRAME /004</p>
+      <img src="aliceframe4.jpeg" alt="Alice in Wonderland frame 4" width="520" height="270">
+    </div>
+    
   
   
   
