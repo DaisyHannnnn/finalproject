@@ -75,7 +75,122 @@
       margin: auto;
       display: block;
     }
+    
+    .watchlist-line{
+        width: 1100px;
+        border: none;
+        border-top: 0.5px solid white;
+        margin: 45px auto 0;
+    }
+    
+    input[name="watchmovie"] {
+    position: absolute;
+    opacity: 0;
+}
+    .watchlist-film{
+      width: 1100px;
+      margin: 50px auto;
+      display: none;
+    }
+    
+    #watch1:checked ~ #watchdetails1 {
+    display: block;
+}
+
+    #watch2:checked ~ #watchdetails2 {
+    display: block;
+}
+      #watch3:checked ~ #watchdetails3 {
+    display: block;
+}
+
+    #watch4:checked ~ #watchdetails4 {
+    display: block;
+}
+    
+      #watch5:checked ~ #watchdetails5 {
+    display: block;
+}
+
+    #watch6:checked ~ #watchdetails6 {
+    display: block;
+}
+    
+      #watch7:checked ~ #watchdetails7 {
+    display: block;
+}
+    
+    
+    
+    .watchlist-film img {
+      width: 1100px;
+      height: 550px;
+      object-fit: cover;
+      display: block;
+    }
+    
+    .watchlist-info{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 25px;
+    }
+    
+    .watchlist-text h2{
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 40px;
+      margin: 0;
+    }
+    
+    .watchlist-text p{
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 18px;
+    }
   
+    .watchlist-arrows label{
+      font-size: 35px;
+      font-weight: 100;
+      color: #c5e2ff;
+      margin-left: 30px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    
+    .watchlist-arrows label:hover {
+      color: white;
+       text-shadow: 0 0 15px #80bfff;
+    }
+    
+    
+     footer{
+        display: grid;
+        grid-template-columns: 540px 540px;
+        padding: 220px 60px 40px;
+        align-items: center;
+        
+      }
+      .footer-left{
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        font-family: "DM Sans", sans-serif;
+        font-size: 25px;
+      }
+      .footer-right{
+         text-align: right;
+         font-family: "IBM Plex Mono", monospace;
+         font-size: 25px;
+         font-weight: 500;
+      }
+    
+     .divider-line2{
+        width: 1100px;
+        border: none;
+        border-top: 0.5px solid white;
+        margin: 45px auto 0;
+      }
+    
+    
   </style>
   </head>
   
@@ -102,6 +217,137 @@ Prompt: "Is it better to use a GIF or a video? How do I add a video in HTML?" --
         <source src="watchlist.mp4" type="video/mp4">
     </video>
 </div>
+    
+    <hr class="watchlist-line">
+    
+    <input type="radio" name="watchmovie" id="watch1" checked>
+    <input type="radio" name="watchmovie" id="watch2">
+    <input type="radio" name="watchmovie" id="watch3">
+    <input type="radio" name="watchmovie" id="watch4">
+    <input type="radio" name="watchmovie" id="watch5">
+    <input type="radio" name="watchmovie" id="watch6">
+    <input type="radio" name="watchmovie" id="watch7">
+    
+    <div class="watchlist-film" id="watchdetails1">
+    <img src="paprikascene.jpg" alt="Paprika film still" width="1100">
+      
+    <div class="watchlist-info">
+       <div class="watchlist-text">
+         <h2>Paprika</h2>
+         <p>2006 / Satoshi Kon</p>
+      </div>
+ 
+      <div class="watchlist-arrows">
+        <label for="watch7">❮</label>
+        <label for="watch2">❯</label>
+      </div> 
+      </div>   
+    </div>  
+      
+         <div class="watchlist-film" id="watchdetails2">
+    <img src="butterfly.jpg" alt="Swallowtail Butterfly" width="1100">
+      
+    <div class="watchlist-info">
+       <div class="watchlist-text">
+         <h2>Swallowtail Butterfly</h2>
+         <p>1996 / Shunji Iwai</p>
+      </div>
+       <div class="watchlist-arrows">
+        <label for="watch1">❮</label>
+        <label for="watch3">❯</label>
+   </div> 
+   </div>    
+    </div>    
+      
+    
+    
+       <div class="watchlist-film" id="watchdetails3">
+    <img src="pans.jpg" alt="Pan's Labyrinth" width="1100">
+      
+    <div class="watchlist-info">
+       <div class="watchlist-text">
+         <h2>Pan's Labyrinth</h2>
+         <p>2006 / Guillermo del Toro</p>
+      </div>
+       <div class="watchlist-arrows">
+        <label for="watch2">❮</label>
+        <label for="watch4">❯</label>
+   </div> 
+   </div>    
+    </div>    
+      
+    
+      <div class="watchlist-film" id="watchdetails4">
+    <img src="R.jpg" alt="Akira" width="1100">
+      
+    <div class="watchlist-info">
+       <div class="watchlist-text">
+         <h2>Akira</h2>
+         <p>1988 / Katsuhiro Otom</p>
+      </div>
+       <div class="watchlist-arrows">
+        <label for="watch3">❮</label>
+        <label for="watch5">❯</label>
+   </div> 
+   </div>    
+    </div>   
+    
+    
+      <div class="watchlist-film" id="watchdetails5">
+    <img src="pomegranates.jpg" alt="The Color of Pomegranates" width="1100">
+      
+    <div class="watchlist-info">
+       <div class="watchlist-text">
+         <h2>The Color of Pomegranates</h2>
+         <p>1988 / Katsuhiro Otom</p>
+      </div>
+       <div class="watchlist-arrows">
+        <label for="watch4">❮</label>
+        <label for="watch6">❯</label>
+   </div> 
+   </div>    
+    </div> 
+    
+    
+       <div class="watchlist-film" id="watchdetails6">
+    <img src="egg.jpg" alt="Angel's Egg" width="1100">
+      
+    <div class="watchlist-info">
+       <div class="watchlist-text">
+         <h2>Angel's Egg</h2>
+         <p>1985 / Mamoru Oshii</p>
+      </div>
+       <div class="watchlist-arrows">
+        <label for="watch5">❮</label>
+        <label for="watch7">❯</label>
+   </div> 
+   </div>    
+    </div> 
+    
+       <div class="watchlist-film" id="watchdetails7">
+    <img src="Ri.jpg" alt="Shiki-Jitsu" width="1100">
+      
+    <div class="watchlist-info">
+       <div class="watchlist-text">
+         <h2>Shiki-Jitsu</h2>
+         <p>2000 / Hideaki Anno</p>
+      </div>
+       <div class="watchlist-arrows">
+        <label for="watch6">❮</label>
+        <label for="watch1">❯</label>
+   </div> 
+   </div>    
+    </div> 
+    <hr class="divider-line2">
+    <footer>  
+  <div class="footer-left">
+    <img src="logo.png" alt="CINEMA logo" width="135">
+    <p>2026</p>
+    </div>
+  <div class="footer-right">
+    <p>GBDA 228 - Daisy Han</p>
+    </div>
+</footer>
     
   </body>
   
