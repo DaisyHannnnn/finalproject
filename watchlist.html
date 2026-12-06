@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ÇINÉMA | Watchlist</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <style>
+
+      /* AI-assisted CSS: Background image
+   Tool: ChatGPT
+   Prompt: How do I add a background image to my
+   website, make it cover the screen, and keep
+   it fixed while scrolling?
+*/
+      body{
+        background-color: #000000;
+        color: white;
+        width: 1200px;
+        margin: 0 auto;
+        background-image: url("background-glow.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+      }
+    
+     nav{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid #777d88;
+        height: 126px;
+        box-sizing: border-box;
+      }
+      
+      nav ul{
+        list-style: none;
+        display: flex;
+        gap: 40px;
+        padding: 0;
+      }
+      nav a{
+        color: white;
+        text-decoration: none;
+        font-family: "DM Sans", sans-serif;
+        font-size: 20px;
+        font-weight: 400;
+      }
+      
+      nav img{
+        width: 115px;
+        height: auto;
+        margin-left: 20px;
+      }
+    
+    .watchlist-title{
+      font-size: 20px;
+        padding-top: 30px;
+        padding-left: 35px;
+        font-weight: 250;
+        margin-top: 0;
+        font-family: "DM Sans", sans-serif;
+    }
+    
+    .watchlist-animation{
+      width: 1200px;
+      margin: 50px auto;
+      position: relative;
+    }
+    
+     .watchlist-animation video{
+      width: 100%;
+      margin: auto;
+      display: block;
+    }
+  
+  </style>
+  </head>
+  
+  <body>
+    <nav>
+
+  <img src="logo.png" alt="CINEMA logo" width="115">
+  <ul>
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="collection.html">COLLECTION</a></li>
+    <li><a href="watchlist.html">WATCHLIST</a></li>
+    <li><a href="about.html">ABOUT ME</a></li>
+  </ul>
+</nav>
+    
+    <h1 class="watchlist-title">WATCHLIST</h1>
+    
+    <!-- AI Disclosure: ChatGPT assisted with embedding an MP4
+video with autoplay, muting, and looping.
+Prompt: "Is it better to use a GIF or a video? How do I add a video in HTML?" -->
+    
+    <div class="watchlist-animation">
+    <video autoplay muted loop>
+        <source src="watchlist.mp4" type="video/mp4">
+    </video>
+</div>
+    
+  </body>
+  
+</html>
