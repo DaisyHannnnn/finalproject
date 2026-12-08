@@ -189,7 +189,27 @@
         border-top: 0.5px solid white;
         margin: 45px auto 0;
       }
+    .explore-button{
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      border: 0.5px solid white;
+      padding: 6px 40px;
+      z-index: 10;
+      color: white;
+      background: rgba(0, 0, 0, 0.6);
+      font-family: "IBM Plex Mono", monospace;
+        font-size: 20px;
+      text-decoration: none;
+     transition: 0.3s;
+    }
     
+    .explore-button:hover {
+    box-shadow: 0 0 21px #c5e2ff;
+    border-color: #c5e2ff;
+    color: white;
+}
     
   </style>
   </head>
@@ -212,13 +232,17 @@
 video with autoplay, muting, and looping.
 Prompt: "Is it better to use a GIF or a video? How do I add a video in HTML?" -->
     
-    <div class="watchlist-animation">
-    <video autoplay muted loop>
+      <div class="watchlist-animation">
+        <video autoplay muted loop>
         <source src="watchlist.mp4" type="video/mp4">
     </video>
+
+    <a href="#watchlist-content" class="explore-button">EXPLORE</a>
+
 </div>
+
     
-    <hr class="watchlist-line">
+    <hr class="watchlist-line" id="watchlist-content">
     
     <input type="radio" name="watchmovie" id="watch1" checked>
     <input type="radio" name="watchmovie" id="watch2">
