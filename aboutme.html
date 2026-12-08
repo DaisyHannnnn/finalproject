@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+  <head>
+    <meta charset="UTF-8">
+    <title>ÇINÉMA | About Me</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    
+  <style>
+
+      /* AI-assisted CSS: Background image
+   Tool: ChatGPT
+   Prompt: How do I add a background image to my
+   website, make it cover the screen, and keep
+   it fixed while scrolling?
+*/
+      body{
+        background-color: #000000;
+        color: white;
+        width: 1200px;
+        margin: 0 auto;
+        background-image: url("background-glow.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+      }
+    
+     nav{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid #777d88;
+        height: 126px;
+        box-sizing: border-box;
+      }
+      
+      nav ul{
+        list-style: none;
+        display: flex;
+        gap: 40px;
+        padding: 0;
+      }
+      nav a{
+        color: white;
+        text-decoration: none;
+        font-family: "DM Sans", sans-serif;
+        font-size: 20px;
+        font-weight: 400;
+      }
+      
+      nav img{
+        width: 115px;
+        height: auto;
+        margin-left: 20px;
+      }
+      .about-title{
+      font-size: 20px;
+        padding-top: 30px;
+        padding-left: 35px;
+        font-weight: 250;
+        margin-top: 0;
+        font-family: "DM Sans", sans-serif;
+    }
+    .about-profile{
+      display: grid;
+      grid-template-columns: 500px 550px;
+      gap: 50px;
+      width: 1100;
+      margin: 100px auto 80px;
+    }
+    .about-left img{
+      width: 550px;
+      height: 550px;
+      object-fit: cover;
+      border-radius: 10px;
+      display: block;
+    }
+    .about-right{
+      text-align: left;
+      padding-left: 80px;
+    }
+    
+    .about-right h2{
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 64px;
+      font-weight: 660;
+      margin-top: 0;
+      margin-bottom: 14px;
+    }
+    .curator{
+       font-family: "DM Sans", sans-serif;
+      font-size: 22px;
+      color: #c5e2ff;
+    }
+    
+    .profile-line{
+      width: 420px;
+      border: none;
+      border-top: 1px solid white;
+      margin: 15px 0;
+    }
+    .interest{
+      font-family: "DM Sans", sans-serif;
+      font-size: 25px;
+      font-weight: 600;
+    }
+    .about-line{
+       width: 1100px;
+        border: none;
+        border-top: 0.5px solid white;
+        margin: 45px auto 0;
+    }
+    .film-profile{
+       font-family: "DM Sans", sans-serif;
+      padding-top: 50px;
+      text-align: left;
+      width: 1100px;
+      margin: 0 auto;
+      font-size: 25px;
+      font-weight: 250;
+    }
+    
+    .film-stats{
+      width: 1100px;
+      margin: 80px auto 50px;
+       text-align: center;
+      table-layout: fixed;
+      border-collapse: collapse;
+    }
+    
+   
+    .film-stats tr:first-child td {
+       font-family: "IBM Plex Mono", monospace;
+      font-size: 50px;
+      font-weight: 700;
+      padding-bottom: 25px;
+    }
+     .film-stats tr:last-child td {
+      font-family: "DM Sans", sans-serif;
+      font-size: 30px;
+      font-weight: 500;
+      
+    }
+    
+    .directors{
+       width: 1100px;
+    margin: 50px auto;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 25px;
+      font-weight: 550;
+       text-align: left;
+    }
+    
+    .directors span{
+      color: #729BBF;
+    }
+    
+    .contact{
+      width: 1100px;
+      margin: 40px auto;
+      text-align: left;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 25px;
+    }
+    
+    .contact a{
+      color: #C5E2FF;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    
+    .contact a:hover{
+      color: white;
+      text-shadow: 0 0 15px #80bfff;
+    }
+    
+    
+    
+    
+    
+    
+     </style>
+  </head>
+  
+  <body>
+    <nav>
+
+  <img src="logo.png" alt="CINEMA logo" width="115">
+  <ul>
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="collection.html">COLLECTION</a></li>
+    <li><a href="watchlist.html">WATCHLIST</a></li>
+    <li><a href="aboutme.html">ABOUT ME</a></li>
+  </ul>
+</nav>
+    
+    <h1 class="about-title">ABOUT ME</h1>
+    
+    
+    <div class="about-profile">
+      <div class="about-left">
+         <img src="IMG_3509.jpg" alt="Profile Picture" width="550" height="550">
+      </div>
+      <div class="about-right">
+        <h2>DAISY HAN</h2>
+        <p class="curator">
+          THE CURATOR OF ÇINÉMA
+        </p>
+        <hr class="profile-line">
+        <p class="interest">
+          DIGITAL ARTS · FILM · DESIGN
+        </p>
+      </div>
+      
+    </div>
+    
+     <hr class="about-line">
+      <p class="film-profile">             
+      MY FILM PROFILE         
+      </p>
+    <!-- AI Disclosure: ChatGPT assisted with explaining
+HTML table structure and borderless table styling.
+Prompt: "How can I create a borderless table
+for My Film Profile?" -->
+    
+    <table class="film-stats">
+      <tr>
+      <td>100+</td>
+      <td>07</td>
+      <td>2026</td>
+      </tr>
+      <tr>
+        <td>Films Watched</td>
+        <td>Watchlist</td>
+        <td>Archive Founded</td>
+      </tr>
+    </table>
+    
+     <hr class="about-line">
+    <p class="film-profile">
+      FAVOURITE DIRECTORS
+    </p>
+    
+    <div class="directors">
+      
+      <p><span>01</span> / Satoshi Kon</p>
+      <p><span>02</span> / Shunji Iwai</p>
+      <p><span>03</span> / Tetsuya Nakashima</p>
+    </div>
+    
+    
+     <p class="film-profile">
+      GET IN TOUCH
+    </p>
+    
+    <div class="contact">
+      <a href="mailto:d78han@uwaterloo.ca">Waterloo 
+        Email</a>
+    </div>
