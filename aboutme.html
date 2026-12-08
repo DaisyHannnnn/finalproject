@@ -15,6 +15,14 @@
    website, make it cover the screen, and keep
    it fixed while scrolling?
 */
+    /* AI-generated visual asset
+   Tool: ChatGPT Image Generation
+   AI was used to generate and refine the
+   starfield background according to
+   my visual direction.
+
+   Background image reused from index.html.
+*/
       body{
         background-color: #000000;
         color: white;
@@ -26,7 +34,16 @@
         background-repeat: no-repeat;
         background-attachment: fixed;
       }
-    
+    /* AI Assistance: Navigation layout
+   Tool: ChatGPT
+   Prompt summary: How can I position the logo
+   on the left and navigation links on the right?
+
+   Navigation styling reused from index.html.
+
+   Reference: W3Schools - CSS Flexbox
+   https://www.w3schools.com/css/css3_flexbox.asp
+*/
      nav{
         display: flex;
         align-items: center;
@@ -63,13 +80,31 @@
         margin-top: 0;
         font-family: "DM Sans", sans-serif;
     }
+    
+    /* AI Assistance: Profile alignment and debugging
+   Tool: ChatGPT
+   Prompt summary: Why is there no visible gap
+   between my profile picture and text?
+
+   AI assisted with troubleshooting image width,
+   grid spacing and padding.
+*/
     .about-profile{
       display: grid;
       grid-template-columns: 500px 550px;
       gap: 50px;
-      width: 1100;
+      width: 1100px;
       margin: 100px auto 80px;
     }
+    
+    /* AI Assistance: Profile image styling
+   Tool: ChatGPT
+   Prompt summary: How can I display my profile
+   picture at a fixed size without distortion?
+
+   Used to understand object-fit and border-radius
+   based on my original Figma design.
+*/
     .about-left img{
       width: 550px;
       height: 550px;
@@ -121,7 +156,16 @@
       font-size: 25px;
       font-weight: 250;
     }
-    
+    /* AI Assistance: Table styling
+   Tool: ChatGPT
+   Prompt summary: How can I style a borderless
+   table with three equally sized columns?
+
+   HTML tables were introduced in Week 3.
+   AI assisted with table-layout, border-collapse
+   and styling individual rows using
+   :first-child and :last-child.
+*/
     .film-stats{
       width: 1100px;
       margin: 80px auto 50px;
@@ -143,7 +187,12 @@
       font-weight: 500;
       
     }
-    
+    /* AI Assistance: Text styling
+   Tool: ChatGPT
+   Used to understand how span elements can
+   apply a different colour to the archive
+   numbers without affecting the director names.
+*/
     .directors{
        width: 1100px;
     margin: 50px auto;
@@ -164,7 +213,15 @@
       font-family: "IBM Plex Mono", monospace;
       font-size: 25px;
     }
-    
+    /* AI Assistance: Email link styling
+   Tool: ChatGPT
+
+   Prompt summary: How can I style my email
+   link with a glowing hover effect?
+
+   Used to understand transition, text-shadow
+   and descendant selectors for link styling.
+*/
     .contact a{
       color: #C5E2FF;
       text-decoration: none;
@@ -175,7 +232,23 @@
       color: white;
       text-shadow: 0 0 15px #80bfff;
     }
-    
+    /* AI Assistance: Footer component
+   Tool: ChatGPT
+   Prompt summary: How can I align the logo,
+   year and course information in the footer?
+
+   Used to understand Flexbox and element
+   alignment based on my original Figma design.
+
+   Footer styling reused from index.html.
+
+   Additional learning references:
+   W3Schools - CSS Flexbox
+   https://www.w3schools.com/css/css3_flexbox.asp
+
+   W3Schools - CSS Flex Container
+   https://www.w3schools.com/css/css3_flexbox_container.asp
+*/
      footer{
         display: grid;
         grid-template-columns: 540px 540px;
@@ -206,7 +279,14 @@
   
   <body>
     <nav>
+<!--
+AI Assistance: Navigation component
+Tool: ChatGPT
+Prompt summary: How do I create a navigation
+menu linking four HTML pages?
 
+Navigation structure reused from index.html.
+-->
   <img src="logo.png" alt="CINEMA logo" width="115">
   <ul>
     <li><a href="index.html">HOME</a></li>
@@ -218,7 +298,16 @@
     
     <h1 class="about-title">ABOUT ME</h1>
     
-    
+    <!--
+AI Assistance: Profile component
+Tool: ChatGPT
+
+AI provided guidance on organizing the profile
+image and text into separate containers using
+the CSS Grid concepts introduced in Week 7.
+
+The visual layout was based on my Figma design.
+-->
     <div class="about-profile">
       <div class="about-left">
          <img src="IMG_3509.jpg" alt="Profile Picture" width="550" height="550">
@@ -262,7 +351,12 @@ for My Film Profile?" -->
     <p class="film-profile">
       FAVOURITE DIRECTORS
     </p>
-    
+    <!--
+AI Assistance: Text formatting
+Tool: ChatGPT
+Used to understand how span elements can
+separate the styling of numbers and names.
+-->
     <div class="directors">
       
       <p><span>01</span> / Satoshi Kon</p>
@@ -274,7 +368,13 @@ for My Film Profile?" -->
      <p class="film-profile">
       GET IN TOUCH
     </p>
-    
+    <!--
+AI Assistance: Email link
+Tool: ChatGPT
+
+AI assisted with implementing the mailto
+hyperlink and explaining its functionality.
+-->
     <div class="contact">
       <a href="mailto:d78han@uwaterloo.ca">Waterloo 
         Email</a>
@@ -282,7 +382,16 @@ for My Film Profile?" -->
     
     
       <hr class="about-line">
-    
+    <!--
+AI Assistance: Footer component
+Tool: ChatGPT
+
+Used to understand how to group the logo,
+year and course information into separate
+containers based on my original design.
+
+Footer structure reused from index.html.
+-->
     
      <footer>  
   <div class="footer-left">

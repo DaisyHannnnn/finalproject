@@ -1,6 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-CA">
+
 <head>
+  <meta charset="UTF-8">
 <title>ÇINÉMA | Watchlist</title>
 
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
@@ -13,6 +15,14 @@
    Prompt: How do I add a background image to my
    website, make it cover the screen, and keep
    it fixed while scrolling?
+*/
+    /* AI-generated visual asset
+   Tool: ChatGPT Image Generation
+   AI was used to generate and refine the
+   starfield background according to
+   my visual direction.
+
+   Background image reused from index.html.
 */
       body{
         background-color: #000000;
@@ -82,7 +92,20 @@
         border-top: 0.5px solid white;
         margin: 45px auto 0;
     }
-    
+    /* AI-assisted component: CSS-only slideshow
+   Tool: ChatGPT
+
+   Prompt summary: How can I create a movie
+   slideshow with previous and next arrows
+   without using JavaScript?
+
+   AI assisted with hidden radio inputs,
+   attribute selectors, the :checked pseudo-class
+   and the general sibling combinator (~).
+
+   This interaction was adapted from the
+   interactive gallery on my Collection page.
+*/
     input[name="watchmovie"] {
     position: absolute;
     opacity: 0;
@@ -120,7 +143,13 @@
     display: block;
 }
     
-    
+    /* AI Assistance: Image cropping
+   Tool: ChatGPT
+
+   Used to understand object-fit: cover
+   and maintain consistent image dimensions
+   without distortion.
+*/
     
     .watchlist-film img {
       width: 1100px;
@@ -128,6 +157,17 @@
       object-fit: cover;
       display: block;
     }
+    
+    /* AI Assistance: Flexbox alignment
+   Tool: ChatGPT
+
+   Prompt summary: How can I position the movie
+   title on the left and navigation arrows
+   on the right?
+
+   Reference: W3Schools - CSS Flexbox
+   https://www.w3schools.com/css/css3_flexbox.asp
+*/
     
     .watchlist-info{
       display: flex;
@@ -146,6 +186,16 @@
       font-family: "IBM Plex Mono", monospace;
       font-size: 18px;
     }
+    
+    /* AI Assistance: Arrow hover effect
+   Tool: ChatGPT
+
+   Prompt summary: How can I create a glowing
+   hover effect for the slideshow arrows?
+
+   Used to understand cursor, transition
+   and text-shadow properties.
+*/
   
     .watchlist-arrows label{
       font-size: 35px;
@@ -160,7 +210,23 @@
       color: white;
        text-shadow: 0 0 15px #80bfff;
     }
-    
+    /* AI Assistance: Footer component
+   Tool: ChatGPT
+   Prompt summary: How can I align the logo,
+   year and course information in the footer?
+
+   Used to understand Flexbox and element
+   alignment based on my original Figma design.
+
+   Footer styling reused from index.html.
+
+   Additional learning references:
+   W3Schools - CSS Flexbox
+   https://www.w3schools.com/css/css3_flexbox.asp
+
+   W3Schools - CSS Flex Container
+   https://www.w3schools.com/css/css3_flexbox_container.asp
+*/
     
      footer{
         display: grid;
@@ -189,6 +255,18 @@
         border-top: 0.5px solid white;
         margin: 45px auto 0;
       }
+    
+    /* AI-assisted component: Explore button overlay
+   Tool: ChatGPT
+
+   Prompt summary: How can I position an Explore
+   button in the centre of the video and create
+   a glowing hover effect?
+
+   AI assisted with absolute positioning,
+   transform: translate(), z-index and box-shadow
+   to implement my intended button design.
+*/
     .explore-button{
       position: absolute;
       top: 50%;
@@ -216,7 +294,14 @@
   
   <body>
     <nav>
+<!--
+AI Assistance: Navigation component
+Tool: ChatGPT
+Prompt summary: How do I create a navigation
+menu linking four HTML pages?
 
+Navigation structure reused from index.html.
+-->
   <img src="logo.png" alt="CINEMA logo" width="115">
   <ul>
     <li><a href="index.html">HOME</a></li>
@@ -228,6 +313,17 @@
     
     <h1 class="watchlist-title">WATCHLIST</h1>
     
+   <!--
+Animation Asset Disclosure
+Tool: Animos
+Template: Card Tunnel
+
+The animation was created using an existing
+template on Animos. I selected and arranged
+the film posters, customized the animation,
+and exported it as an MP4 file.
+-->
+    
     <!-- AI Disclosure: ChatGPT assisted with embedding an MP4
 video with autoplay, muting, and looping.
 Prompt: "Is it better to use a GIF or a video? How do I add a video in HTML?" -->
@@ -236,14 +332,34 @@ Prompt: "Is it better to use a GIF or a video? How do I add a video in HTML?" --
         <video autoplay muted loop>
         <source src="watchlist.mp4" type="video/mp4">
     </video>
+<!--
+AI Assistance: Internal page navigation
+Tool: ChatGPT
 
+Prompt summary: How can I make the Explore
+button jump to the movie slideshow below?
+
+AI assisted with linking the button to
+the corresponding section ID.
+-->
     <a href="#watchlist-content" class="explore-button">EXPLORE</a>
 
 </div>
 
     
     <hr class="watchlist-line" id="watchlist-content">
-    
+    <!--
+AI-assisted component: Movie slideshow
+Tool: ChatGPT
+
+Prompt summary: How can I switch between seven
+movies using previous and next arrows without
+JavaScript?
+
+AI assisted with the radio input and label
+structure, including the circular navigation
+between the first and last movies.
+-->
     <input type="radio" name="watchmovie" id="watch1" checked>
     <input type="radio" name="watchmovie" id="watch2">
     <input type="radio" name="watchmovie" id="watch3">
@@ -307,7 +423,7 @@ Prompt: "Is it better to use a GIF or a video? How do I add a video in HTML?" --
     <div class="watchlist-info">
        <div class="watchlist-text">
          <h2>Akira</h2>
-         <p>1988 / Katsuhiro Otom</p>
+         <p>1988 / Katsuhiro Otomo</p>
       </div>
        <div class="watchlist-arrows">
         <label for="watch3">❮</label>
@@ -323,7 +439,7 @@ Prompt: "Is it better to use a GIF or a video? How do I add a video in HTML?" --
     <div class="watchlist-info">
        <div class="watchlist-text">
          <h2>The Color of Pomegranates</h2>
-         <p>1988 / Katsuhiro Otom</p>
+         <p>1969 / Sergei Parajanov</p>
       </div>
        <div class="watchlist-arrows">
         <label for="watch4">❮</label>
@@ -363,6 +479,16 @@ Prompt: "Is it better to use a GIF or a video? How do I add a video in HTML?" --
    </div>    
     </div> 
     <hr class="divider-line2">
+    <!--
+AI Assistance: Footer component
+Tool: ChatGPT
+
+Used to understand how to group the logo,
+year and course information into separate
+containers based on my original design.
+
+Footer structure reused from index.html.
+-->
     <footer>  
   <div class="footer-left">
     <img src="logo.png" alt="CINEMA logo" width="135">

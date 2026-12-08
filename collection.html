@@ -14,6 +14,12 @@
    website, make it cover the screen, and keep
    it fixed while scrolling?
 */
+      
+      /* AI-generated visual asset
+   Tool: ChatGPT Image Generation
+   Starfield background reused from index.html.
+   Generated according to my visual direction.
+*/
       body{
         background-color: #000000;
         color: white;
@@ -25,7 +31,16 @@
         background-repeat: no-repeat;
         background-attachment: fixed;
       }
-      
+      /* AI Assistance: Navigation layout
+   Tool: ChatGPT
+   Prompt summary: How can I position the logo
+   on the left and navigation links on the right?
+
+   Navigation styling reused from index.html.
+
+   Reference: W3Schools - CSS Flexbox
+   https://www.w3schools.com/css/css3_flexbox.asp
+*/
        nav{
         display: flex;
         align-items: center;
@@ -69,8 +84,17 @@
       }
      /* AI-assisted CSS: Horizontal scrolling gallery
    Tool: ChatGPT
-   Prompt: How can I display five movie posters
+   Prompt: How can I display ten movie posters
    at a time and allow horizontal scrolling?
+*/
+      /* AI Assistance: Poster styling
+   Tool: ChatGPT
+   Prompt summary: How can I maintain consistent
+   poster dimensions without stretching the images
+   and create a glowing hover effect?
+
+   AI assistance was used to understand object-fit,
+   flex-shrink and box-shadow.
 */
       
       .poster-gallery {
@@ -121,7 +145,21 @@
     box-shadow: 0 0 8px #ffffff,
                 0 0 20px #80bfff;
 }
-      
+    
+      /* AI-assisted component: CSS-only interactive gallery
+   Tool: ChatGPT
+
+   Prompt summary: How can I make movie posters
+   clickable and display the corresponding movie
+   information without using JavaScript?
+
+   AI assisted with the use of hidden radio inputs,
+   attribute selectors, the :checked pseudo-class,
+   and the general sibling combinator (~).
+
+   The interaction was implemented according to
+   my original gallery design in Figma.
+*/
   input[name="movie"] {
     position: absolute;
     opacity: 0;
@@ -167,7 +205,20 @@
     display: block;
 }
 
+/* AI Assistance: Movie information alignment
+   Tool: ChatGPT
 
+   Prompt summary: How can I align the movie
+   information beside the image and keep the
+   movie duration at the bottom?
+
+   CSS Grid was introduced in Week 7.
+   AI assisted with align-items, flex-direction
+   and automatic margins within Flexbox.
+
+   Reference: W3Schools - CSS Flexbox
+   https://www.w3schools.com/css/css3_flexbox.asp
+*/
 .movie-information {
     display: grid;
     grid-template-columns: 400px 650px;
@@ -229,6 +280,14 @@
     margin-top: auto;
     margin-bottom: 0; 
 }
+      
+      /* AI Assistance: Image cropping
+   Tool: ChatGPT
+   Prompt summary: How can I fit an image into
+   a fixed-size container without distorting it?
+
+   Used to understand object-fit and object-position.
+*/
       .movie-left img{
         width: 400px;
         height: 600px;
@@ -253,12 +312,26 @@
         padding-top: 20px;
       }
       
+      /* AI Assistance: Selected frames gallery
+   Tool: ChatGPT
+
+   Prompt summary: How can I display four film
+   stills in a two-column grid and align them
+   with the rest of my page?
+
+   AI assisted with image cropping, rounded corners,
+   grid alignment and troubleshooting spacing.
+
+   The grid layout was based on my Figma design
+   and the CSS Grid concepts introduced in Week 7.
+*/
+      
       .frames-gallery{
         display: none;
         grid-template-columns: 520px 520px;
         column-gap: 60px;
         row-gap: 90px;
-        width: 1100;
+        width: 1100px;
         margin: 80px auto;
         justify-content: center;
       }
@@ -277,7 +350,17 @@
        font-weight: 700;
        margin-bottom: 10px;
 }
-      
+      /* AI-assisted component: Dynamic selected frames
+   Tool: ChatGPT
+
+   Prompt summary: How can I make the selected
+   film stills change when a different movie
+   poster is clicked without using JavaScript?
+
+   Used the same radio-input and :checked
+   mechanism as the movie details component
+   to display the corresponding film frames.
+*/
 #movie1:checked ~ #frames1 {
     display: grid;
 }
@@ -315,7 +398,16 @@
 }
       
       
-      
+      /* AI Assistance: Footer component
+   Tool: ChatGPT
+   Footer styling reused from index.html.
+
+   AI assisted with understanding Flexbox
+   and element alignment.
+
+   Reference: W3Schools - CSS Flexbox
+   https://www.w3schools.com/css/css3_flexbox.asp
+*/
        footer{
         display: grid;
         grid-template-columns: 540px 540px;
@@ -340,7 +432,11 @@
     </style>
   </head>
 <body>
-
+<!--
+AI Assistance: Navigation component
+Tool: ChatGPT
+Navigation structure reused from index.html.
+-->
     <nav>
       <img src="logo.png" alt="CINEMA logo" width="115">
       <ul>
@@ -351,10 +447,18 @@
       </ul>
     </nav>
 <p class="collection-title">PERSONAL MOVIE COLLECTION </p>
-  <!-- AI-assisted component: Horizontal movie gallery
-     Tool: ChatGPT
-     Prompt: How can I create a horizontally scrolling
-     movie poster gallery? -->
+ <!--
+AI-assisted component: Interactive movie gallery
+Tool: ChatGPT
+
+Prompt summary: How can I create a horizontally
+scrolling movie gallery where clicking a poster
+displays the corresponding movie information
+and selected film frames without JavaScript?
+
+AI assisted with the radio input and label
+structure used to implement the interaction.
+-->
 <input type="radio" name="movie" id="movie1" checked>
 <input type="radio" name="movie" id="movie2">
 <input type="radio" name="movie" id="movie3">
@@ -408,7 +512,22 @@
   </label>
   
 </div>
-  
+  <!--
+AI Assistance: Interactive movie details
+Tool: ChatGPT
+
+AI assisted with structuring the movie details
+containers and connecting their IDs to the
+corresponding radio inputs.
+-->
+<!--
+AI Assistance: Written content
+Tool: ChatGPT
+
+AI was used to draft concise film synopses
+for the movies I personally selected for
+my film archive.
+-->
   <div class="movie-details" id="details1">
     <div class="movie-information">
      <div class="movie-left">
@@ -614,7 +733,14 @@
   
   <hr class="frames-line">
   <p class="frames-title">SELECTED FRAMES</p>
-  
+  <!--
+AI Assistance: Interactive film frames
+Tool: ChatGPT
+
+AI assisted with connecting the selected frames
+containers to the corresponding radio inputs
+and troubleshooting nested HTML elements.
+-->
   <div class="frames-gallery" id="frames1">
     <div class="frame">
       <p>FRAME /001</p>
@@ -788,15 +914,6 @@
   
   
   
-  
-  
-  
-  
-  
-  
-  
-  
-  
    <div class="frames-gallery" id="frames9">
     <div class="frame">
       <p>FRAME /001</p>
@@ -840,7 +957,11 @@
   
   
   <hr class="divider-line2"> 
-  
+  <!--
+AI Assistance: Footer component
+Tool: ChatGPT
+Footer structure reused from index.html.
+-->
   <footer>  
   <div class="footer-left">
     <img src="logo.png" alt="CINEMA logo" width="135">
